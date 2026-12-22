@@ -1,0 +1,258 @@
+[gd_scene format=3 uid="uid://xci3f8ti1ob3"]
+
+[ext_resource type="Texture2D" uid="uid://c8uvhse46xwuc" path="res://ERehkuw.png" id="1_wtcfe"]
+[ext_resource type="Theme" uid="uid://c5ebylxbwsc2x" path="res://new_theme.tres" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://cgibd5eeqxedc" path="res://control.gd" id="2_epypp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_epypp"]
+bg_color = Color(0.35221496, 0.7269906, 0.8306062, 1)
+
+[node name="Node2D" type="Node2D" unique_id=834678948]
+
+[node name="ERehkuw" type="Sprite2D" parent="." unique_id=865231403]
+position = Vector2(573.75, 324.00003)
+scale = Vector2(0.3977431, 0.35666668)
+texture = ExtResource("1_wtcfe")
+
+[node name="Control" type="Control" parent="." unique_id=982307618]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_epypp")
+
+[node name="Panel" type="Panel" parent="Control" unique_id=406071366]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 10.632001
+anchor_bottom = 9.0460005
+offset_left = 45.0
+offset_top = 46.0
+offset_right = 673.72
+offset_bottom = 189.15997
+theme = ExtResource("2_0e48y")
+
+[node name="Label" type="Label" parent="Control/Panel" unique_id=1277997692]
+layout_mode = 0
+offset_left = 271.0
+offset_top = 494.0
+offset_right = 1040.0
+offset_bottom = 604.0
+theme_override_colors/font_color = Color(0.44312033, 0.6445093, 1, 1)
+theme_override_font_sizes/font_size = 80
+text = "Снежинок: 0"
+
+[node name="Мобы" type="Control" parent="Control/Panel" unique_id=530201622]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="Control/Panel/Мобы" unique_id=1743366201]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 410.0
+offset_right = 236.0
+offset_bottom = 493.0
+text = "500"
+
+[node name="Button2" type="Button" parent="Control/Panel/Мобы" unique_id=304144796]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 323.0
+offset_right = 233.0
+offset_bottom = 403.0
+text = "400"
+
+[node name="Button3" type="Button" parent="Control/Panel/Мобы" unique_id=1364391742]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 231.0
+offset_right = 225.0
+offset_bottom = 313.0
+text = "300"
+metadata/quizmobs300 = 0
+
+[node name="Button5" type="Button" parent="Control/Panel/Мобы" unique_id=710860746]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 142.0
+offset_right = 229.0
+offset_bottom = 222.0
+text = "200"
+
+[node name="Label2" type="Label" parent="Control/Panel/Мобы" unique_id=1323004523]
+layout_mode = 0
+offset_left = 38.0
+offset_right = 215.0
+offset_bottom = 69.0
+theme_override_font_sizes/font_size = 50
+text = "Мобы"
+
+[node name="Button4" type="Button" parent="Control/Panel/Мобы" unique_id=1101601556]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 57.0
+offset_right = 224.0
+offset_bottom = 137.0
+text = "100"
+
+[node name="Структуры" type="Control" parent="Control/Panel" unique_id=1481978452]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="Control/Panel/Структуры" unique_id=1746172809]
+layout_mode = 0
+offset_left = 429.0
+offset_top = 410.0
+offset_right = 653.0
+offset_bottom = 493.0
+text = "500"
+
+[node name="Button2" type="Button" parent="Control/Panel/Структуры" unique_id=1640893326]
+layout_mode = 0
+offset_left = 427.0
+offset_top = 323.0
+offset_right = 650.0
+offset_bottom = 403.0
+text = "400"
+
+[node name="Button3" type="Button" parent="Control/Panel/Структуры" unique_id=283780362]
+layout_mode = 0
+offset_left = 430.0
+offset_top = 231.0
+offset_right = 642.0
+offset_bottom = 313.0
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/Структуры" unique_id=365187143]
+layout_mode = 0
+offset_left = 427.0
+offset_top = 57.0
+offset_right = 641.0
+offset_bottom = 137.0
+text = "100"
+
+[node name="Button5" type="Button" parent="Control/Panel/Структуры" unique_id=498345257]
+layout_mode = 0
+offset_left = 431.0
+offset_top = 142.0
+offset_right = 646.0
+offset_bottom = 222.0
+text = "200"
+
+[node name="Label2" type="Label" parent="Control/Panel/Структуры" unique_id=1351456315]
+layout_mode = 0
+offset_left = 400.0
+offset_right = 723.0
+offset_bottom = 69.0
+theme_override_font_sizes/font_size = 50
+text = "Структуры"
+
+[node name="Биомы" type="Control" parent="Control/Panel" unique_id=1651484308]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="Control/Panel/Биомы" unique_id=173625750]
+layout_mode = 0
+offset_left = 814.0
+offset_top = 416.0
+offset_right = 1038.0
+offset_bottom = 499.0
+text = "500"
+
+[node name="Button2" type="Button" parent="Control/Panel/Биомы" unique_id=517641208]
+layout_mode = 0
+offset_left = 812.0
+offset_top = 329.0
+offset_right = 1035.0
+offset_bottom = 409.0
+text = "400"
+
+[node name="Button3" type="Button" parent="Control/Panel/Биомы" unique_id=431766432]
+layout_mode = 0
+offset_left = 815.0
+offset_top = 237.0
+offset_right = 1027.0
+offset_bottom = 319.0
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/Биомы" unique_id=2014269665]
+layout_mode = 0
+offset_left = 812.0
+offset_top = 63.0
+offset_right = 1026.0
+offset_bottom = 143.0
+text = "100"
+
+[node name="Button5" type="Button" parent="Control/Panel/Биомы" unique_id=593050285]
+layout_mode = 0
+offset_left = 816.0
+offset_top = 148.0
+offset_right = 1031.0
+offset_bottom = 228.0
+text = "200"
+
+[node name="Label2" type="Label" parent="Control/Panel/Биомы" unique_id=1478943055]
+layout_mode = 0
+offset_left = 840.0
+offset_top = 6.0
+offset_right = 1017.0
+offset_bottom = 75.0
+theme_override_font_sizes/font_size = 50
+text = "Биомы"
+
+[node name="Panel2" type="Panel" parent="Control" unique_id=461592903]
+visible = false
+layout_mode = 0
+offset_left = 28.0
+offset_top = 43.0
+offset_right = 1109.0
+offset_bottom = 560.0
+theme = ExtResource("2_0e48y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_epypp")
+
+[node name="Label" type="Label" parent="Control/Panel2" unique_id=1364660121]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 1066.0
+offset_bottom = 134.0
+theme_override_font_sizes/font_size = 46
+text = "hkgfdgnjdhbjfrJBHDcgfgngrankgrnkdfnjdsgHNg"
+
+[node name="Button" type="Button" parent="Control/Panel2" unique_id=1351559752]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 172.0
+offset_right = 450.0
+offset_bottom = 273.0
+text = "Белый медведь"
+
+[node name="Button2" type="Button" parent="Control/Panel2" unique_id=159670958]
+layout_mode = 0
+offset_left = 610.0
+offset_top = 171.0
+offset_right = 925.0
+offset_bottom = 272.0
+text = "Зимогор"
+
+[node name="Button3" type="Button" parent="Control/Panel2" unique_id=2122883018]
+layout_mode = 0
+offset_left = 105.0
+offset_top = 340.0
+offset_right = 408.0
+offset_bottom = 441.0
+text = "Мерзляк"
+
+[node name="Button4" type="Button" parent="Control/Panel2" unique_id=717930017]
+layout_mode = 0
+offset_left = 610.0
+offset_top = 338.0
+offset_right = 925.0
+offset_bottom = 439.0
+text = "Снеговик"
+
+[connection signal="pressed" from="Control/Panel/Мобы/Button3" to="Control" method="_mobs_300" flags=18]
+[connection signal="pressed" from="Control/Panel2/Button3" to="Control" method="_good_answer" flags=18]
